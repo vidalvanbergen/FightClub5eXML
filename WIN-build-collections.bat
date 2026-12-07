@@ -8,9 +8,9 @@ goto :eof
 
 REM Function to display help text
 :display_help
-  echo Usage: %~n0 [-5.5e] [-android] [-h/-?] path-to-collections\collection-file.xml path-to-utilities\merge.xslt [optional path-to-compendium-destination-directory]
+  echo Usage: %~n0 [-RemoveVersionTag] [-android] [-h/-?] path-to-collections\collection-file.xml path-to-utilities\merge.xslt [optional path-to-compendium-destination-directory]
   echo.
-  echo   -5.5e     Remove '[5.5e]' from the generated compendiums.
+  echo   -RemoveVersionTag     Remove '[5.5e]' from the generated compendiums.
   echo   -android  Put item detail (rarity and attunement requirements) into description of items.
   echo   -h/-?     Display this help message.
   echo.
@@ -19,7 +19,7 @@ REM Function to display help text
   echo.
   echo Examples:
   echo   %~n0 collections\collection1.xml Utilities\merge.xslt             Compile collections\collection1.xml.
-  echo   %~n0 -5.5e -android collections\*.xml Utilities\merge.xslt Compendiums  Compile all XML files in collections\, remove '[5.5e]', enable Android mode, and output to Compendiums\.
+  echo   %~n0 -RemoveVersionTag -android collections\*.xml Utilities\merge.xslt Compendiums  Compile all XML files in collections\, remove '[5.5e]', enable Android mode, and output to Compendiums\.
   exit /b 0
 goto :eof
 
@@ -30,7 +30,7 @@ set "flag_android="
 :parse_args
 if "%1"=="-h" goto :display_help
 if "%1"=="-?" goto :display_help
-if "%1"=="-5.5e" (
+if "%1"=="-RemoveVersionTag" (
   set "flag_5.5e=true"
   shift
   goto :parse_args
