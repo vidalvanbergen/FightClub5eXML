@@ -1,6 +1,8 @@
 ## CHANGE LOG
 
-### 2026-##-##
+### 2027-##-##
+
+### 2026-12-09
 * Updated and Added `Crooked Moon` 5.5e edition, shared by @SillyK.
 * Added `Flee, Mortals!` Official Third Party 5e content, shared by @ViannaEuphoria.
 * Added `Volo's Complete Subrace Handbook` Indie 5e content, shared by @ViannaEuphoria.
