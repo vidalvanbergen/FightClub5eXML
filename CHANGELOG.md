@@ -1,6 +1,8 @@
 ## CHANGE LOG
 
 ### 2027-##-##
+* Added `Underdark Options 2` Unearthed Arcana 5.5e Content, shared by @ViannaEuphoria.
+* Added `Underdark Options 3` Unearthed Arcana 5.5e Content, shared by @ViannaEuphoria.
 
 ### 2026-12-09
 * Updated and Added `Crooked Moon` 5.5e edition, shared by @SillyK.

@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<compendium version="5" auto_indent="NO">
+  <class>
+    <name>Druid [5.5e]</name>
+    <!-- Druid Subclass: Circle of Spores V2 (UA) -->
+    <autolevel level="3">
+      <feature optional="YES">
+        <name>Druid Subclass: Circle of Spores V2 (UA)</name>
+        <text>Steward the Cycle of Life, Death, and Decay Druids of the Circle of Spores find beauty in decay. They revere the ability of mold and other fungi to grow from and transform lifeless material. These Druids believe that life and death are parts of a grand cycle, where each stage feeds into the next.
+	Druids of the Circle of Spores also see undeath as a part of this grand cycle so long as it's temporary. But all things must eventually decompose to make room for new life. Undead that seek to replace all life with undeath or that try to avoid passing to a final rest violate the cycle and must be thwarted.
+
+Fungal Symbiosis:
+Druids of this circle develop a symbiotic relationship with a special type of fungal spore. In exchange for the spores' propagation, they protect the druid and empower their magic. You can roll on or choose a result from the Spore Druid Origins table to inspire your first encounter with your spores.
+
+Spore Druid Origins:
+1d6 | You First Encountered Your Spores When
+1 | You ingested a mushroom you definitely should not have.
+2 | You searched a rotting corpse and inhaled the burst of gas spores that erupted from its chest.
+3 | An aging archdruid passed their sporesand their duty to propagate said sporeson to you.
+4 | You participated in a myconid melding ceremony.
+5 | You died, and a powerful myconid sovereign took pity and reanimated you.
+6 | Psilofyr the Spore Lord visited your dreams to waken your abilities.
+
+Source:	Underdark Options 3 p. 3 (Unearthed Arcana)</text>
+        <roll description="Spore Druid Origins">1d6</roll>
+      </feature>
+      <feature optional="YES">
+        <name>Level 3: Circle Spells (Circle of Spores V2 (UA))</name>
+        <text>When you reach a Druid level specified in the Circle of Spores Spells table, you thereafter always have the listed spells prepared.
+
+Circle of Spores Spells:
+Druid Level | Prepared Spells
+З | Blindness/Deafness, Charm Person, Chill Touch, Gentle Repose
+5 | Animate Dead, Gaseous Form
+7 | Blight, Confusion
+9 | Cloudkill, Contagion
+
+Source:	Underdark Options 3 p. 4 (Unearthed Arcana)</text>
+      </feature>
+      <feature optional="YES">
+        <name>Level 3: Halo of Spores (Circle of Spores V2 (UA))</name>
+        <text>Invisible spores fill a 10-foot Emanation originating from you, granting you the following benefits.
+
+	Mycelial Grasp. Your spores extend your magic's reach. When you cast a spell with a range of Touch, your range instead equals your Halo of Spores range.
+
+	Rapport Spores. You have telepathy with a range equal to your Halo of Spores range. If you already have telepathy, its range increases by 10 feet.
+
+Source:	Underdark Options 3 p. 4 (Unearthed Arcana)</text>
+        <roll description="Necrotic Damage" level="3">1d4</roll>
+        <roll description="Necrotic Damage" level="6">1d6</roll>
+        <roll description="Necrotic Damage" level="10">1d8</roll>
+        <roll description="Necrotic Damage" level="14">1d10</roll>
+      </feature>
+      <feature optional="YES">
+        <name>Level 3: Symbiotic Entity (Circle of Spores V2 (UA))</name>
+        <text>As a Bonus Action, you can expend a use of your Wild Shape feature to waken your spores, rather than for shape-shifting. When you waken your spores, you gain a number of Temporary Hit Points equal to four times your Druid level. This awakening lasts for 10 minutes. It ends early if you dismiss it (no action required), have the Incapacitated condition, or use this feature again. While your spores are awakened, you gain the following benefits.
+
+	Deadly Halo. When you deal your Halo of Spores damage, roll the damage die a second time and add the number rolled to the total.
+
+	Entropic Empowerment. Once per turn, you can deal an extra 1d6 Necrotic damage to a target you hit with a melee attack roll using a weapon or an Unarmed Strike.
+
+Source:	Underdark Options 3 p. 4 (Unearthed Arcana)</text>
+        <roll description="Extra Necrotic Damage">1d6</roll>
+      </feature>
+    </autolevel>
+    <autolevel level="6">
+      <feature optional="YES">
+        <name>Level 6: Fungal Infestation (Circle of Spores V2 (UA))</name>
+        <text>If a Small or Medium creature that isn't a Construct dies within 30 feet of you, you can immediately repurpose its corpse with your spores (no action required). Choose one of the following options.
+	You can use this feature a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses of it when you finish a Long Rest.
+
+	Grasping Mycelia. Mycelia sprout from the corpse and lash out at enemies. Each creature of your choice within 15 feet of the corpse makes a Strength saving throw against your spell save DC. On a failed save, a creature takes 1d6 Necrotic damage and is pulled up to 5 feet toward the corpse. This damage increases to 1d10 at level 14.
+
+	Network Extension. You cause a second Halo of Spores to surround the corpse in a 10-foot Emanation for 1 minute. You can activate any Halo of Spores or Symbiotic Entity ability in the corpse's Emanation as though it were your own.
+
+	Rapid Decomposition. Your spores rapidly decompose the corpse, destroying it and restoring Hit Points to you or another creature you can see within 30 feet of the corpse. The number of Hit Points is equal to 4 times your Druid level.
+
+Source:	Underdark Options 3 p. 4 (Unearthed Arcana)</text>
+        <roll description="Necrotic Damage" level="6">1d6</roll>
+        <roll description="Necrotic Damage" level="14">1d10</roll>
+      </feature>
+      <counter>
+        <name>Fungal Infestation</name>
+        <value>%5</value>
+        <reset>L</reset>
+        <subclass>Circle of Spores v2 (UA)</subclass>
+      </counter>
+    </autolevel>
+    <autolevel level="10">
+      <feature optional="YES">
+        <name>Level 10: Improved Halo of Spores (Circle of Spores V2 (UA))</name>
+        <text>Your Halo of Spores is now a 20-foot Emanation. Additionally, when you awaken your Symbiotic Entity, you gain the following benefit.
+
+	Obfuscating Spores. A creature that takes damage from the Deadly Halo benefit of your Symbiotic Entity also has the Blinded condition until the end of its next turn.
+
+Source:	Underdark Options 3 p. 4 (Unearthed Arcana)</text>
+        <roll description="Necrotic Damage">2d8</roll>
+      </feature>
+    </autolevel>
+    <autolevel level="14">
+      <feature optional="YES">
+        <name>Level 14: Fungal Body (Circle of Spores V2 (UA))</name>
+        <text>You have Immunity to the Blinded, Deafened, Frightened, and Poisoned conditions. Any Critical Hit against you counts as a normal hit instead, unless you have the Incapacitated condition.
+	Additionally, if you have the Unconscious condition, your spores take over your body's motor functions to steer you to safety. The Unconscious condition doesn't reduce your Speed to O. On your turn, your spores direct your movement, moving you away from enemies by the safest route.
+
+Source:	Underdark Options 3 p. 4 (Unearthed Arcana)</text>
+      </feature>
+    </autolevel>
+  </class>
+  <spell>
+    <name>Blindness/Deafness [5.5e]</name>
+    <classes>Druid [5.5e] (Circle of Spores v2 (UA))</classes>
+  </spell>
+  <spell>
+    <name>Charm Person [5.5e]</name>
+    <classes>Druid [5.5e] (Circle of Spores v2 (UA))</classes>
+  </spell>
+  <spell>
+    <name>Chill Touch [5.5e]</name>
+    <classes>Druid [5.5e] (Circle of Spores v2 (UA))</classes>
+  </spell>
+  <spell>
+    <name>Animate Dead [5.5e]</name>
+    <classes>Druid [5.5e] (Circle of Spores v2 (UA))</classes>
+  </spell>
+  <spell>
+    <name>Confusion [5.5e]</name>
+    <classes>Druid [5.5e] (Circle of Spores v2 (UA))</classes>
+  </spell>
+  <spell>
+    <name>Contagion [5.5e]</name>
+    <classes>Druid [5.5e] (Circle of Spores v2 (UA))</classes>
+  </spell>
+  <spell>
+    <name>Gentle Repose [5.5e]</name>
+    <classes>Druid [5.5e] (Circle of Spores v2 (UA))</classes>
+  </spell>
+  <spell>
+    <name>Gaseous Form [5.5e]</name>
+    <classes>Druid [5.5e] (Circle of Spores v2 (UA))</classes>
+  </spell>
+  <spell>
+    <name>Blight [5.5e]</name>
+    <classes>Druid [5.5e] (Circle of Spores v2 (UA))</classes>
+  </spell>
+  <spell>
+    <name>Cloudkill [5.5e]</name>
+    <classes>Druid [5.5e] (Circle of Spores v2 (UA))</classes>
+  </spell>
+</compendium>
