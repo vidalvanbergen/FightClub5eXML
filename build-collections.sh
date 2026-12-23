@@ -96,7 +96,7 @@ compile_file() {
 
   # If filename contains 5.5e but not 5e, create [UNTAGGED] version without [5.5e]
   if [[ "$REMOVE_VERSION_TAG" = false && "$base_name" == *_5.5e* ]]; then
-    local untagged_name="${base_name%.xml}_[UNTAGGED].xml"
+    local untagged_name="${base_name%.xml}_UNTAGGED.xml"
     local untagged_file="Compendiums/$untagged_name"
 
     # echo " > Creating untagged version: '$untagged_name'"
