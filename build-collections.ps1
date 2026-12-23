@@ -270,9 +270,9 @@ while ($queue.Count -gt 0 -or $running.Count -gt 0) {
             $failures++
         }
 
-        # If filename contains '_5.5e' (and we are not stripping tags), also emit an [UNTAGGED] copy
+        # If filename contains '_5.5e' (and we are not stripping tags), also emit an UNTAGGED copy
         if (-not $RemoveVersionTag -and $job.Name -match '_5\.5e') {
-            $untaggedName = [System.IO.Path]::GetFileNameWithoutExtension($job.Name) + '_[UNTAGGED].xml'
+            $untaggedName = [System.IO.Path]::GetFileNameWithoutExtension($job.Name) + '_UNTAGGED.xml'
             $untaggedPath = Join-Path $OutDir $untaggedName
             Copy-Item -LiteralPath $job.Out -Destination $untaggedPath -Force
             Remove-VersionTag -Path $untaggedPath
